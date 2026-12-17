@@ -38,3 +38,13 @@ print(listAnp + 1) # 각 원소에 1을 더함
 
 npArr01 = np.array([10,20,30,40,50,60,70,80])
 print(npArr01[[1,3,5]]) # npArr01 의 원소중 인덱스가 1 3 5 인 원소들을 배열로 반환
+
+nparrA = np.array([[1,2,3],[4,5,6],[7,8,9]])
+nparrB = np.array([[2,3,4],[5,6,7],[8,9,10]])
+
+print(nparrA[:,1]+nparrB[:, 0])
+
+npArr = np.array([10,20,30,40,50,60,70,80])
+npArrResult = npArr > 50 # boolean 타입의 배열로 반환
+print(npArrResult)
+
